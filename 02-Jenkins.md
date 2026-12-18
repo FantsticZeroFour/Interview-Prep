@@ -1,5 +1,3 @@
----
-
 # 1. Jenkins Fundamentals
 
 ## Q1. What is Jenkins, and why do we use it?
